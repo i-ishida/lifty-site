@@ -87,13 +87,13 @@
   </url>
   <url>
     <loc>https://liftyfit.com/blog/multi-gym-tracking.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://liftyfit.com/blog/multi-gym-tracking.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://liftyfit.com/en/blog/multi-gym-tracking.html" />
   </url>
   <url>
     <loc>https://liftyfit.com/en/blog/multi-gym-tracking.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://liftyfit.com/blog/multi-gym-tracking.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://liftyfit.com/en/blog/multi-gym-tracking.html" />
   </url>
@@ -348,5 +348,17 @@
     <lastmod>2026-11-13</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://liftyfit.com/blog/superset-drop-set.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://liftyfit.com/en/blog/superset-drop-set.html" />
+  </url>
+  <url>
+    <loc>https://liftyfit.com/blog/machine-weight-units.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://liftyfit.com/blog/machine-weight-units.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://liftyfit.com/en/blog/machine-weight-units.html" />
+  </url>
+  <url>
+    <loc>https://liftyfit.com/en/blog/machine-weight-units.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://liftyfit.com/blog/machine-weight-units.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://liftyfit.com/en/blog/machine-weight-units.html" />
   </url>
 </urlset>
